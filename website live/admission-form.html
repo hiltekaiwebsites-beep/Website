@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Apply — Hiltek Centre for AI &amp; Robotics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./images/logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #070D19; --navy-2: #0C1527;
+      --paper: #F6F9FC; --paper-card: #FFFFFF;
+      --cyan: #00C2FF; --copper: #0B4EA2; --copper-deep: #083A7A;
+      --ink: #070D19; --slate: #52637A;
+      --font-display: 'Space Grotesk', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { background: var(--paper); color: var(--ink); font-family: var(--font-body); min-height: 100vh; }
+    h1, h2, h3 { font-family: var(--font-display); }
+
+    .topbar {
+      background: var(--navy); padding: 1rem 1.5rem;
+      display:flex; align-items:center; justify-content:space-between;
+    }
+    .topbar a.back { color: var(--cyan); font-family: var(--font-mono); font-size:.82rem; letter-spacing:.05em; }
+    .topbar .brand { color:#fff; font-weight:700; font-family: var(--font-display); font-size:1.05rem; }
+
+    .wrap { max-width: 880px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+
+    .card { background: var(--paper-card); border-radius: 6px; overflow: hidden; box-shadow: 0 25px 60px rgba(10,27,51,.12); position: relative; }
+    .card::before, .card::after { content:""; position:absolute; width:18px; height:18px; border-color: var(--copper); z-index: 2; }
+    .card::before { top:14px; left:14px; border-top:2px solid var(--copper); border-left:2px solid var(--copper); }
+    .card::after { bottom:14px; right:14px; border-bottom:2px solid var(--copper); border-right:2px solid var(--copper); }
+
+    .card-header { background: var(--navy); padding: 2.5rem 2rem; text-align:center; position: relative; overflow: hidden; }
+    .card-header .eyebrow {
+      font-family: var(--font-mono); font-size:.75rem; letter-spacing:.14em; text-transform: uppercase;
+      color: var(--cyan); display:block; margin-bottom:.8rem;
+    }
+    .card-header h1 { color:#fff; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom:.6rem; }
+    .card-header p { color:#AFBFD4; font-size:.92rem; }
+
+    form { padding: 2.2rem 2rem 2.5rem; display:flex; flex-direction:column; gap: 2.2rem; }
+
+    .field-block label {
+      display:block; font-family: var(--font-mono); font-size:.72rem; letter-spacing:.08em;
+      text-transform: uppercase; color: var(--copper); margin-bottom:.5rem;
+    }
+    .input {
+      width:100%; padding:.85rem 1rem; border-radius:6px; border:1px solid #d1d5db;
+      background:#fff; font-size:.95rem; color:var(--ink); font-family: var(--font-body);
+      outline:none; transition: all .2s ease;
+    }
+    .input:focus { border-color: var(--copper); box-shadow: 0 0 0 3px rgba(11,78,162,.15); }
+    select.input { appearance:none; -webkit-appearance:none; cursor:pointer;
+      background-image: url("data:image/svg+xml,%3Csvg fill='none' stroke='%230B4EA2' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+      background-repeat:no-repeat; background-position: right 1rem center; background-size:1rem;
+    }
+
+    .section-title {
+      font-size:1rem; font-weight:700; color: var(--ink);
+      border-left: 3px solid var(--copper); padding-left:.7rem; margin-bottom: 1.2rem;
+      font-family: var(--font-display);
+    }
+    .grid-2 { display:grid; grid-template-columns: 1fr; gap: 1.2rem; }
+    @media (min-width: 700px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+    .grid-3 { display:grid; grid-template-columns: 1fr; gap: 1.2rem; }
+    @media (min-width: 700px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+
+    .terms {
+      display:flex; align-items:flex-start; gap:.8rem; background: var(--paper);
+      border: 1px solid #e2e8f0; padding: 1rem 1.2rem; border-radius:6px; font-size:.85rem; color: var(--slate);
+    }
+    .terms input { margin-top:3px; accent-color: var(--copper); }
+
+    .submit-btn {
+      width:100%; padding: 1rem; border-radius: 8px; border:none; cursor:pointer;
+      background: var(--copper); color:#fff; font-weight:700; font-size:1.02rem;
+      transition: background .25s ease, transform .25s ease;
+    }
+    .submit-btn:hover { background: var(--copper-deep); transform: translateY(-2px); }
+    .submit-btn[disabled] { opacity:.6; cursor:not-allowed; transform:none; }
+
+    .selected-program {
+      display:inline-flex; align-items:center; gap:.5rem; background: rgba(0,194,255,.12);
+      border: 1px solid rgba(0,194,255,.4); color:#fff; font-family: var(--font-mono); font-size:.78rem;
+      padding:.5rem 1rem; border-radius: 999px; margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <span class="brand">Hiltek <span style="color:#00C2FF;">AI &amp; Robotics</span></span>
+    <a class="back" href="index.html">← Back to site</a>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <div class="card-header">
+        <span class="eyebrow">Admission Form</span>
+        <h1>Apply for your program</h1>
+        <p>Fill in your details carefully — we'll reach out within 2 working days.</p>
+        <div id="programBadge" class="selected-program" style="display:none;"></div>
+      </div>
+
+      <form id="admissionForm">
+
+        <div class="field-block">
+          <label for="program">Selected Program</label>
+          <select id="program" class="input">
+            <option value="">Select a program</option>
+            <optgroup label="Courses Open to All">
+              <option value="Python Embedded C">Python Embedded C</option>
+              <option value="Robotics & IoT">Robotics &amp; IoT</option>
+              <option value="AI & Automation">AI &amp; Automation</option>
+              <option value="Python">Python</option>
+              <option value="Java Programming">Java Programming</option>
+              <option value="Embedded C">Embedded C</option>
+              <option value="Data Analytics">Data Analytics</option>
+              <option value="Oracle Database Design">Oracle Database Design</option>
+              <option value="Programming with SQL">Programming with SQL</option>
+              <option value="Auto CAD">Auto CAD</option>
+              <option value="PCB Design">PCB Design</option>
+              <option value="ROS & RPA">ROS &amp; RPA</option>
+              <option value="STEM Courses">STEM Courses</option>
+              <option value="Innovative Designing (3D)">Innovative Designing (3D)</option>
+            </optgroup>
+            <optgroup label="Special Activities">
+              <option value="Summer Camp">Summer Camp</option>
+              <option value="Workshops">Workshops</option>
+              <option value="Seminars">Seminars</option>
+              <option value="Online/Offline Courses">Online / Offline Courses (Hands-on Projects)</option>
+              <option value="Project Guidance">Project Guidance</option>
+              <option value="Internship Training">Internship Training</option>
+              <option value="Skill Development Training">Skill Development Training</option>
+              <option value="Competitions & Robotics Expo">Competitions &amp; Robotics Expo</option>
+              <option value="Hackathons">Hackathons</option>
+              <option value="Guest Lecture">Guest Lecture</option>
+            </optgroup>
+            <optgroup label="Research Guidance">
+              <option value="Arduino Embedded System">Arduino Embedded System</option>
+              <option value="Machine Learning">Machine Learning</option>
+              <option value="Brain-Computer Interface">Brain-Computer Interface</option>
+              <option value="Artificial Intelligence">Artificial Intelligence</option>
+              <option value="Intelligent Automation">Intelligent Automation</option>
+              <option value="Mobile Robots">Mobile Robots</option>
+              <option value="Assistive Devices">Assistive Devices</option>
+              <option value="Rehabilitation Robotics">Rehabilitation Robotics</option>
+              <option value="Smart Systems">Smart Systems</option>
+            </optgroup>
+            <optgroup label="School, College & Internship">
+              <option value="Demo Class">Demo Class (Free Trial)</option>
+              <option value="School Training Program">School Training Program</option>
+              <option value="College Training Program">College Training Program</option>
+              <option value="Internship Program">Internship Program</option>
+              <option value="Robotics Lab Training">Robotics Lab Training</option>
+              <option value="AI & Machine Learning">AI &amp; Machine Learning</option>
+              <option value="Advanced Robotics">Advanced Robotics</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div>
+          <h3 class="section-title">Personal Details</h3>
+          <div class="grid-2">
+            <input name="name" placeholder="Full Name *" required class="input" />
+            <input name="email" type="email" placeholder="Email Address *" required class="input" />
+            <input name="phone" placeholder="Phone Number *" required class="input" />
+            <input name="whatsapp" placeholder="WhatsApp Number" class="input" />
+            <input name="college" placeholder="College / University" class="input" />
+            <input name="degree" placeholder="Degree / Course" class="input" />
+          </div>
+          <div class="grid-2" style="margin-top: 1.2rem;">
+            <select name="gender" class="input">
+              <option value="">Select Gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+            </select>
+            <input name="dob" type="date" class="input" />
+          </div>
+        </div>
+
+        <div>
+          <h3 class="section-title">Emergency Contact</h3>
+          <div class="grid-2">
+            <input name="emergencyName" placeholder="Emergency Contact Name" class="input" />
+            <input name="emergencyContact" placeholder="Emergency Contact Number" class="input" />
+          </div>
+        </div>
+
+        <div>
+          <h3 class="section-title">Address Details</h3>
+          <div style="display:flex; flex-direction:column; gap: 1.2rem;">
+            <input name="address" placeholder="Street Address" class="input" />
+            <div class="grid-3">
+              <input name="city" placeholder="City" class="input" />
+              <input name="district" placeholder="District" class="input" />
+              <input name="pincode" placeholder="Pincode" class="input" />
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="section-title">Additional Information</h3>
+          <div class="grid-2">
+            <input name="staff" placeholder="College Staff Reference (Optional)" class="input" />
+            <select name="lead" class="input">
+              <option value="">How did you hear about us?</option>
+              <option>College</option>
+              <option>Instagram</option>
+              <option>Referral</option>
+              <option>Website</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="terms">
+          <input type="checkbox" required />
+          I confirm that all information provided above is true and correct to the best of my knowledge.
+        </label>
+
+        <button type="submit" class="submit-btn" id="submitBtn">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const programSelect = document.getElementById("program");
+    const programBadge = document.getElementById("programBadge");
+
+    function reflectProgram() {
+      if (programSelect.value) {
+        programBadge.style.display = "inline-flex";
+        programBadge.textContent = "TRACK // " + programSelect.value;
+      } else {
+        programBadge.style.display = "none";
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const selectedProgram = params.get("program");
+      const stored = localStorage.getItem("selectedProgram");
+
+      if (selectedProgram) {
+        programSelect.value = selectedProgram;
+      } else if (stored) {
+        programSelect.value = stored;
+      }
+      reflectProgram();
+    });
+
+    programSelect.addEventListener("change", reflectProgram);
+
+    const form = document.getElementById("admissionForm");
+    const submitBtn = document.getElementById("submitBtn");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const data = Object.fromEntries(new FormData(form));
+      data.program = programSelect.value;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Submitting…";
+
+      try {
+        const res = await fetch(
+          "https://script.google.com/macros/s/AKfycbzzEvoB8DxXenhXEvYWh4dxO-eJ5rwEe22C_M3xE55rM_DIXEyXMYzRbSI3sEqOac3pjg/exec",
+          {
+            method: "POST",
+            body: JSON.stringify(data),
+          }
+        );
+
+        if (!res.ok) throw new Error("Network error");
+
+        alert("🎉 Application submitted successfully!");
+        form.reset();
+        localStorage.removeItem("selectedProgram");
+        reflectProgram();
+
+      } catch (err) {
+        alert("❌ Submission failed. Please try again.");
+        console.error(err);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Submit Application";
+      }
+    });
+  </script>
+
+</body>
+</html>

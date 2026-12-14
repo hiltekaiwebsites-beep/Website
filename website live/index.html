@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hiltek Centre for AI &amp; Robotics — Nagercoil</title>
+  <meta name="description" content="Hiltek Centre for AI & Robotics trains school and college students in Nagercoil through hands-on labs, internships and industry-grade projects in AI, Robotics and IoT." />
+  <link rel="icon" href="./images/logo.png" type="image/png">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- ============== COMPANY TOP BAR ============== -->
+  <div class="company-topbar">
+    <div class="wrap">
+      <a href="#home" class="company-masthead" aria-label="Hiltek Centre for AI &amp; Robotics Pvt Ltd">
+        <img src="./images/logo.png" alt="Hiltek Centre for AI &amp; Robotics Pvt Ltd Logo" class="company-masthead-logo" />
+        <div class="company-masthead-text">
+          <span class="company-name-main">HILTEK</span>
+          <span class="company-name-sub">CENTRE FOR AI &amp; ROBOTICS PVT LTD</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ============== HEADER ============== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="#home" class="brand" aria-label="Hiltek AI &amp; Robotics">
+        <img src="./images/logo.png" alt="Hiltek AI &amp; Robotics" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#administration" class="nav-link">Administration</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#internship" class="nav-link">Internship</a>
+        <div class="nav-dropdown">
+          <a href="#events" class="nav-link dropdown-toggle">Events ▾</a>
+          <div class="dropdown-menu">
+            <a href="#events" onclick="showEventTab('tekday')">Tekday Photos</a>
+            <a href="#events" onclick="showEventTab('competition')">Competition Photos</a>
+            <a href="#events" onclick="showEventTab('novo')">Novo Robot</a>
+          </div>
+        </div>
+        <a href="#gallery-section" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="admission-form.html?program=Demo%20Class" class="nav-cta nav-cta-outline">Book Demo</a>
+        <a href="admission-form.html" class="nav-cta">Apply Now</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="https://hiltek-store.onrender.com/" target="_blank" rel="noopener noreferrer" class="nav-cta nav-cta-staff">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          Staff Login
+        </a>
+      </div>
+
+      <button id="menuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="overlay"></div>
+  <aside id="sidebar">
+    <nav>
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#administration" class="nav-link">Administration</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#internship" class="nav-link">Internship</a>
+      <a href="#events" class="nav-link" style="font-weight:700;">Events</a>
+      <a href="#events" class="nav-link sub-link" onclick="showEventTab('tekday')">Tekday Photos</a>
+      <a href="#events" class="nav-link sub-link" onclick="showEventTab('competition')">Competition Photos</a>
+      <a href="#events" class="nav-link sub-link" onclick="showEventTab('novo')">Novo Robot</a>
+      <a href="#gallery-section" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <div class="sidebar-actions">
+        <a href="admission-form.html?program=Demo%20Class" class="btn-outline" style="text-align:center; border-color: var(--copper); color:var(--copper);">Book Demo</a>
+        <a href="admission-form.html" class="btn-primary" style="text-align:center; justify-content:center;">Apply Now</a>
+        <a href="https://hiltek-store.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-outline btn-staff" style="text-align:center;">Staff Login</a>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- ============== HERO ============== -->
+  <section id="home" class="hero">
+    <div class="hero-photo-bg"></div>
+    <div class="hero-grid-bg"></div>
+    <svg class="traces" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,120 L260,120 L300,160 L560,160 L600,120 L1200,120" />
+      <path d="M0,540 L220,540 L260,500 L640,500 L680,540 L1200,540" />
+      <path d="M100,0 L100,80 L160,140 L160,600 L220,660 L220,700" />
+    </svg>
+
+    <div class="hero-content">
+      <span class="eyebrow on-dark">AI · Robotics · IoT — Nagercoil, Tamil Nadu</span>
+      <h1>Where students build <span class="accent">real robots</span>, not just read about them.</h1>
+      <p class="lead">
+        Hiltek Centre for AI &amp; Robotics runs hands-on labs, internships and industry-grade
+        projects for school and college students — turning circuit diagrams into working prototypes.
+      </p>
+      <div class="hero-ctas">
+        <a href="admission-form.html" class="btn-primary">Apply for Internship →</a>
+        <a href="#programs" class="btn-outline">Explore Programs</a>
+      </div>
+
+      <div class="spec-strip">
+        <div class="cell"><div class="val"><span class="counter" data-target="8">0</span>+</div><div class="lab">Years Training</div></div>
+        <div class="cell"><div class="val"><span class="counter" data-target="5000">0</span>+</div><div class="lab">Projects Built</div></div>
+        <div class="cell"><div class="val"><span class="counter" data-target="7000">0</span>+</div><div class="lab">Students Mentored</div></div>
+        <div class="cell"><div class="val"><span class="counter" data-target="30">0</span>+</div><div class="lab">Programs Offered</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== MARQUEE ============== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>
+        <span>PYTHON</span><span>ARDUINO</span><span>MACHINE LEARNING</span><span>ROS</span>
+        <span>IOT SYSTEMS</span><span>PCB DESIGN</span><span>EMBEDDED C</span><span>JAVA</span>
+        <span>ORACLE SQL</span><span>AUTOCAD</span><span>3D DESIGN</span><span>ROBOTICS EXPO</span>
+      </span>
+      <span aria-hidden="true">
+        <span>PYTHON</span><span>ARDUINO</span><span>MACHINE LEARNING</span><span>ROS</span>
+        <span>IOT SYSTEMS</span><span>PCB DESIGN</span><span>EMBEDDED C</span><span>JAVA</span>
+        <span>ORACLE SQL</span><span>AUTOCAD</span><span>3D DESIGN</span><span>ROBOTICS EXPO</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- ============== ABOUT ============== -->
+  <section id="about" class="section">
+    <div class="wrap about-grid">
+      <div class="about-media pcb-frame">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="Students working on a robotics project" />
+        <div class="tag">LAB_01 // ROBOTICS BENCH</div>
+        <div class="float-badge">
+          <div class="num"><span class="counter" data-target="7000">0</span>+</div>
+          <div class="lab">Students Trained</div>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <span class="eyebrow">About Hiltek</span>
+        <h2>Built on a simple idea: learning sticks when you build it yourself.</h2>
+
+        <div data-tab-group>
+          <div class="tab-row">
+            <button class="tab-btn active-tab" data-tab="vision">Our Vision</button>
+            <button class="tab-btn" data-tab="mission">Our Mission</button>
+          </div>
+          <div class="tab-content active-content" id="vision">
+            To inspire and train the next generation of innovators and leaders in Artificial
+            Intelligence and Automation — empowering them for a more equitable and
+            technologically advanced society.
+          </div>
+          <div class="tab-content" id="mission">
+            We give learners a unique, challenging environment to apply and sharpen their STEM
+            skills — through competitions, hands-on lab sessions and real design problems built
+            around emerging technology.
+          </div>
+        </div>
+
+        <ul class="feature-list">
+          <li><span class="dot"></span> Lab-first curriculum — every module ends in a working build, not just a slideshow.</li>
+          <li><span class="dot"></span> Mentors drawn from active AI, robotics and IoT project work, not just lecture notes.</li>
+          <li><span class="dot"></span> Pathways for both school students and college interns, from first circuit to final-year project.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace-divider"><div class="line"></div><div class="via"></div><div class="line"></div></div>
+
+  <!-- ============== ADMINISTRATION ============== -->
+  <section id="administration" class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Administration</span>
+        <h2>Leadership &amp; Governance</h2>
+        <p>Guiding Hiltek Centre for AI &amp; Robotics with hands-on academic vision and industry focus.</p>
+      </div>
+
+      <div class="admin-grid">
+        <div class="admin-card pcb-frame">
+          <img src="./images/Correspondent.jpg" alt="Rev. Fr. S. Godwin Selva Justus — Managing Director" />
+          <h3>Rev. Fr. S. Godwin Selva Justus</h3>
+          <p>Managing Director</p>
+        </div>
+        <div class="admin-card pcb-frame">
+          <img src="./images/financial-director.jpg" alt="Rev.Fr.Ranjeeth A — Financial Director" />
+          <h3>Rev.Fr.Ranjeeth A</h3>
+          <p>Financial Director</p>
+        </div>
+        <div class="admin-card pcb-frame">
+          <img src="./images/ceo.jpg" alt="Rev.Fr. J.John Vibin — Chief Executive Officer" />
+          <h3>Rev.Fr. J.John Vibin</h3>
+          <p>Chief Executive Officer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== ACHIEVEMENTS ============== -->
+  <section id="achievements" class="section on-panel on-dark">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow on-dark">Achievements</span>
+        <h2>Milestones from the workbench</h2>
+        <p>A few numbers behind the training — update these with your latest verified figures and wins.</p>
+      </div>
+
+      <div class="achieve-grid">
+        <div class="achieve-card reveal">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v4H5l7 7 7-7h-4V3H9zM5 21h14"/></svg></div>
+          <div class="num">5,000+</div>
+          <h3>Projects Built</h3>
+          <p>Hands-on projects completed by students across our AI, robotics and IoT tracks.</p>
+        </div>
+        <div class="achieve-card reveal">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM2 16l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="num">7,000+</div>
+          <h3>Students Trained</h3>
+          <p>School and college students mentored through labs, workshops and internships.</p>
+        </div>
+        <div class="achieve-card reveal">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+          <div class="num">Kanyakumari District</div>
+          <h3>STEM Outreach</h3>
+          <p>Training delivered to partner schools and colleges across the region.</p>
+        </div>
+        <div class="achieve-card reveal">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15a4 4 0 100-8 4 4 0 000 8zM8.5 14l-1 6 4.5-2.5L16.5 20l-1-6"/></svg></div>
+          <div class="num">8+ Years</div>
+          <h3>Certified Faculty</h3>
+          <p>Trainers holding industry certifications in AI, cloud and robotics practice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== PARTNERS ============== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Partners</span>
+        <h2>Who we work with</h2>
+        <p>We partner directly with institutions to bring hands-on AI, robotics and IoT training into their classrooms and labs.</p>
+      </div>
+      <div class="partner-grid">
+        <div class="partner-cell">CBSE Schools</div>
+        <div class="partner-cell">State Board Schools</div>
+        <div class="partner-cell">Engineering Colleges</div>
+        <div class="partner-cell">Polytechnic Institutes</div>
+        <div class="partner-cell">Corporate STEM Outreach</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace-divider"><div class="line"></div><div class="via"></div><div class="line"></div></div>
+
+  <!-- ============== INTERNSHIP FLIP CARDS ============== -->
+  <section id="internship" class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Internship</span>
+        <h2>Featured internship tracks</h2>
+        <p>Industry-ready, hands-on internship programs — hover a card to see what you'll build.</p>
+      </div>
+
+      <div class="flip-grid">
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=700&q=70" alt="Robotics Lab Training" />
+              <h3>Robotics Lab Training</h3>
+            </div>
+            <div class="flip-back">
+              <h3>Robotics Lab Training</h3>
+              <p>Hands-on experience with real robots, sensors and controllers — built from the ground up.</p>
+              <button onclick="openForm('Robotics Lab Training')">Apply Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=700&q=70" alt="AI & Machine Learning" />
+              <h3>AI &amp; Machine Learning</h3>
+            </div>
+            <div class="flip-back">
+              <h3>AI &amp; Machine Learning</h3>
+              <p>Master ML models, deep learning fundamentals and real-world AI use cases.</p>
+              <button onclick="openForm('AI & Machine Learning')">Apply Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="Advanced Robotics" />
+              <h3>Advanced Robotics</h3>
+            </div>
+            <div class="flip-back">
+              <h3>Advanced Robotics</h3>
+              <p>Go beyond the basics — multi-sensor systems, control logic and autonomous behaviour.</p>
+              <button onclick="openForm('Advanced Robotics')">Apply Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== PROGRAM TRACKS ============== -->
+  <section id="programs" class="section on-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow on-dark">Programs</span>
+        <h2>Three tracks. One workbench.</h2>
+        <p>Every program at Hiltek sits under one of three tracks — pick a starting point and apply directly from there.</p>
+      </div>
+
+      <div class="track-tabs">
+        <button class="track-tab-btn active-tab" data-track="track-all">01 // Open to All</button>
+        <button class="track-tab-btn" data-track="track-activities">02 // Special Activities</button>
+        <button class="track-tab-btn" data-track="track-research">03 // Research Guidance</button>
+        <button class="track-tab-btn" data-track="track-schoolcollege">04 // School, College &amp; Internship</button>
+      </div>
+
+      <div class="track-panel active-content" id="track-all">
+        <p class="desc">Foundational and industry-oriented courses open to every school and college student — no prior experience required.</p>
+        <div class="chip-grid">
+          <a class="chip" href="admission-form.html?program=Python%20Embedded%20C">Python Embedded C</a>
+          <a class="chip" href="admission-form.html?program=Robotics%20%26%20IoT">Robotics &amp; IoT</a>
+          <a class="chip" href="admission-form.html?program=AI%20%26%20Automation">AI &amp; Automation</a>
+          <a class="chip" href="admission-form.html?program=Python">Python</a>
+          <a class="chip" href="admission-form.html?program=Java%20Programming">Java Programming</a>
+          <a class="chip" href="admission-form.html?program=Embedded%20C">Embedded C</a>
+          <a class="chip" href="admission-form.html?program=Data%20Analytics">Data Analytics</a>
+          <a class="chip" href="admission-form.html?program=Oracle%20Database%20Design">Oracle Database Design</a>
+          <a class="chip" href="admission-form.html?program=Programming%20with%20SQL">Programming with SQL</a>
+          <a class="chip" href="admission-form.html?program=Auto%20CAD">Auto CAD</a>
+          <a class="chip" href="admission-form.html?program=PCB%20Design">PCB Design</a>
+          <a class="chip" href="admission-form.html?program=ROS%20%26%20RPA">ROS &amp; RPA</a>
+          <a class="chip" href="admission-form.html?program=STEM%20Courses">STEM Courses</a>
+          <a class="chip" href="admission-form.html?program=Innovative%20Designing%20(3D)">Innovative Designing (3D)</a>
+        </div>
+      </div>
+
+      <div class="track-panel" id="track-activities">
+        <p class="desc">Short-format, high-energy programs — built for exposure, competition and momentum.</p>
+        <div class="chip-grid">
+          <a class="chip" href="admission-form.html?program=Summer%20Camp">Summer Camp</a>
+          <a class="chip" href="admission-form.html?program=Workshops">Workshops</a>
+          <a class="chip" href="admission-form.html?program=Seminars">Seminars</a>
+          <a class="chip" href="admission-form.html?program=Online%2FOffline%20Courses">Online / Offline Courses</a>
+          <a class="chip" href="admission-form.html?program=Project%20Guidance">Project Guidance</a>
+          <a class="chip" href="admission-form.html?program=Internship%20Training">Internship Training</a>
+          <a class="chip" href="admission-form.html?program=Skill%20Development%20Training">Skill Development Training</a>
+          <a class="chip" href="admission-form.html?program=Competitions%20%26%20Robotics%20Expo">Competitions &amp; Robotics Expo</a>
+          <a class="chip" href="admission-form.html?program=Hackathons">Hackathons</a>
+          <a class="chip" href="admission-form.html?program=Guest%20Lecture">Guest Lecture</a>
+        </div>
+      </div>
+
+      <div class="track-panel" id="track-research">
+        <p class="desc">For final-year and postgraduate students who need hands-on guidance on a real research build.</p>
+        <div class="chip-grid">
+          <a class="chip" href="admission-form.html?program=Arduino%20Embedded%20System">Arduino Embedded System</a>
+          <a class="chip" href="admission-form.html?program=Machine%20Learning">Machine Learning</a>
+          <a class="chip" href="admission-form.html?program=Brain-Computer%20Interface">Brain-Computer Interface</a>
+          <a class="chip" href="admission-form.html?program=Artificial%20Intelligence">Artificial Intelligence</a>
+          <a class="chip" href="admission-form.html?program=Intelligent%20Automation">Intelligent Automation</a>
+          <a class="chip" href="admission-form.html?program=Mobile%20Robots">Mobile Robots</a>
+          <a class="chip" href="admission-form.html?program=Assistive%20Devices">Assistive Devices</a>
+          <a class="chip" href="admission-form.html?program=Rehabilitation%20Robotics">Rehabilitation Robotics</a>
+          <a class="chip" href="admission-form.html?program=Smart%20Systems">Smart Systems</a>
+        </div>
+      </div>
+
+      <div class="track-panel" id="track-schoolcollege">
+        <p class="desc">Structured pathways for school students, college students, and interns who want a longer, deeper program rather than a single course.</p>
+        <div class="audience-grid">
+          <div class="audience-card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="School students in a robotics classroom" />
+            <div class="scrim"></div>
+            <div class="body">
+              <span class="tagline">For School Students</span>
+              <h3>School Training Program</h3>
+              <p>Beginner-friendly robotics, coding and STEM sessions designed around the school syllabus and holiday batches.</p>
+              <a class="chip-cta" href="admission-form.html?program=School%20Training%20Program">Apply Now →</a>
+            </div>
+          </div>
+
+          <div class="audience-card">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="College students in a lab session" />
+            <div class="scrim"></div>
+            <div class="body">
+              <span class="tagline">For College Students</span>
+              <h3>College Training Program</h3>
+              <p>Semester-long or short-term training in AI, robotics and IoT, aligned with project and placement needs.</p>
+              <a class="chip-cta" href="admission-form.html?program=College%20Training%20Program">Apply Now →</a>
+            </div>
+          </div>
+
+          <div class="audience-card">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="Intern working on a laptop project" />
+            <div class="scrim"></div>
+            <div class="body">
+              <span class="tagline">For Interns</span>
+              <h3>Internship Program</h3>
+              <p>Full-time, project-based internships that end in a real prototype and a certificate you can show employers.</p>
+              <a class="chip-cta" href="admission-form.html?program=Internship%20Program">Apply Now →</a>
+            </div>
+          </div>
+
+          <div class="audience-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="Free demo class session" />
+            <div class="scrim"></div>
+            <div class="body">
+              <span class="tagline">Try It First</span>
+              <h3>Book a Demo Class</h3>
+              <p>A free, no-obligation session so you can try a live robotics or AI lab before enrolling in a full track.</p>
+              <a class="chip-cta" href="admission-form.html?program=Demo%20Class">Book Free Demo →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== HOW IT WORKS ============== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">How it works</span>
+        <h2>From application to certificate, in four steps</h2>
+      </div>
+      <div class="steps-row">
+        <div class="step-card"><div class="n">STEP 01</div><h3>Apply</h3><p>Choose a track and submit the admission form — takes under five minutes.</p></div>
+        <div class="step-card"><div class="n">STEP 02</div><h3>Learn</h3><p>Work through guided lab sessions with a mentor at your bench, not a projector.</p></div>
+        <div class="step-card"><div class="n">STEP 03</div><h3>Build</h3><p>Turn the module into a working prototype or project of your own.</p></div>
+        <div class="step-card"><div class="n">STEP 04</div><h3>Present &amp; Certify</h3><p>Demo your build on presentation day and walk away with a certificate.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace-divider"><div class="line"></div><div class="via"></div><div class="line"></div></div>
+
+  <!-- ============== WHY HILTEK ============== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Why Hiltek</span>
+        <h2>What makes the training stick</h2>
+        <p>Four things we don't compromise on, in every track and every batch.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 3L4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-5.5-3-2.5 1.4L9.5 3z"/></svg></div>
+          <h3>Lab-First Curriculum</h3>
+          <p>Every module ends in a working build — sensors, controllers and code, not just slides.</p>
+        </div>
+        <div class="why-card">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3.2"/><path stroke-linecap="round" d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg></div>
+          <h3>Mentors, Not Lecturers</h3>
+          <p>Guided by people who build AI, robotics and IoT projects, not just teach from a textbook.</p>
+        </div>
+        <div class="why-card">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path stroke-linecap="round" d="M8 20h8M12 18v2"/></svg></div>
+          <h3>Real Project Pathways</h3>
+          <p>From first circuit to final-year research, every track leads to a project you can demo.</p>
+        </div>
+        <div class="why-card">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 21V9l8-6 8 6v12M9 21v-6h6v6"/></svg></div>
+          <h3>Modern Lab Equipment</h3>
+          <p>Hands-on time with real robots, sensors and controllers — not shared diagrams alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace-divider"><div class="line"></div><div class="via"></div><div class="line"></div></div>
+
+  <!-- ============== EVENTS ============== -->
+  <section id="events" class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Events</span>
+        <h2>Tekday, Competitions &amp; New Arrivals</h2>
+        <p>Highlights from our tech days, competitions, and the newest additions to our robotics lab.</p>
+      </div>
+
+      <div class="event-tabs">
+        <button class="event-tab-btn active" data-tab="tekday" onclick="showEventTab('tekday')">Tekday Photos</button>
+        <button class="event-tab-btn" data-tab="competition" onclick="showEventTab('competition')">Competition Photos</button>
+        <button class="event-tab-btn" data-tab="novo" onclick="showEventTab('novo')">Novo Robot</button>
+      </div>
+
+      <div class="event-grid active" id="tab-tekday">
+        <p class="event-caption">We regularly conduct Tekday events for <strong>Oxford School</strong>, giving students hands-on exposure to robotics, AI and IoT through live demos and guided activities.</p>
+        <div class="event-photo-grid">
+          <div class="event-photo"><img src="./images/gallery1.jpeg" alt="Tekday event at Oxford School" /></div>
+          <div class="event-photo"><img src="./images/gallery2.jpg" alt="Tekday event at Oxford School" /></div>
+          <div class="event-photo"><img src="./images/gallery3.jpg" alt="Tekday event at Oxford School" /></div>
+        </div>
+      </div>
+      <div class="event-grid" id="tab-competition">
+        <p class="event-caption">Moments from robotics and AI competitions our students have taken part in and represented Hiltek at.</p>
+        <div class="event-photo-grid">
+          <div class="event-photo"><img src="./images/competition1.jpg" alt="Competition inauguration ribbon cutting" /></div>
+          <div class="event-photo"><img src="./images/competition2.jpg" alt="Students presenting robotics projects in competition hall" /></div>
+          <div class="event-photo"><img src="./images/competition3.jpg" alt="Judges reviewing student robotics prototype" /></div>
+          <div class="event-photo"><img src="./images/competition4.jpg" alt="Students demonstrating models during competition" /></div>
+          <div class="event-photo"><img src="./images/competition5.jpg" alt="Stage panel introducing Nova at competition event" /></div>
+        </div>
+      </div>
+      <div class="event-grid" id="tab-novo">
+        <p class="event-caption">We recently added the <strong>Novo Robot</strong> to our lab — take a look at its design and features.</p>
+        <div class="event-photo-grid">
+          <div class="event-photo"><img src="./images/nova1.jpg" alt="Meet Nova A1 educational robot" /></div>
+          <div class="event-photo"><img src="./images/nova2.jpg" alt="Nova A1 robot hardware features" /></div>
+          <div class="event-photo"><img src="./images/nova3.jpg" alt="Nova A1 smart classroom specifications" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace-divider"><div class="line"></div><div class="via"></div><div class="line"></div></div>
+
+  <!-- ============== LATEST NEWS ============== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Latest News</span>
+        <h2>Updates from Hiltek</h2>
+        <p>Placeholder updates — swap these for your real announcements, workshops and press mentions.</p>
+      </div>
+
+      <div class="news-grid">
+        <div class="news-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=70" alt="Admissions open" /></div>
+          <div class="body">
+            <span class="date">Announcement</span>
+            <h3>Admissions open for the new training batch</h3>
+            <a class="read-more" href="admission-form.html">Apply Now →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=70" alt="Robotics workshop" /></div>
+          <div class="body">
+            <span class="date">Workshop</span>
+            <h3>Introduction to Robotics — hands-on session for schools</h3>
+            <a class="read-more" href="admission-form.html?program=Workshops">Learn More →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=600&q=70" alt="Research guidance" /></div>
+          <div class="body">
+            <span class="date">Program Update</span>
+            <h3>Research guidance now open for final-year projects</h3>
+            <a class="read-more" href="admission-form.html?program=Machine%20Learning">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace-divider"><div class="line"></div><div class="via"></div><div class="line"></div></div>
+
+  <!-- ============== TESTIMONIALS ============== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What our students say</h2>
+      </div>
+
+      <div style="position:relative;">
+        <button class="slider-btn" onclick="scrollTestimonials(-1)" style="position:absolute; left:-10px; top:50%; transform:translateY(-50%); z-index:10;" aria-label="Previous">‹</button>
+        <button class="slider-btn" onclick="scrollTestimonials(1)" style="position:absolute; right:-10px; top:50%; transform:translateY(-50%); z-index:10;" aria-label="Next">›</button>
+
+        <div id="testimonialViewport">
+          <div id="testimonialTrack" style="display:flex; gap:1.5rem; padding: 0 4px;">
+
+            <div class="testimonial-card">
+              <div class="quote">&ldquo;</div>
+              <img class="avatar" src="./images/student1.jpg" alt="Student" />
+              <h4>Student</h4>
+              <p class="role">ROBOTICS INTERN</p>
+              <p class="text">The internship program at Hiltek Centre for AI and Robotics Pvt. Ltd. gave me real-world exposure to AI, IoT, and automation projects. The mentorship and guidance improved my technical and presentation skills. I highly recommend Hiltek for students who want industry-level training.</p>
+              <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="quote">&ldquo;</div>
+              <img class="avatar" src="./images/student2.jpg" alt="Student" />
+              <h4>Student</h4>
+              <p class="role">AI &amp; IOT TRAINEE</p>
+              <p class="text">My learning experience at Hiltek Centre for AI and Robotics Pvt. Ltd. has been outstanding. The hands-on training in Artificial Intelligence, IoT, and robotics helped me understand real-time applications beyond textbooks.</p>
+              <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="quote">&ldquo;</div>
+              <img class="avatar" src="./images/student3.jpg" alt="Student" />
+              <h4>Student</h4>
+              <p class="role">SCHOOL PROGRAM</p>
+              <p class="text">Hiltek made robotics easy and fun for me. I learned how to build robots, use sensors, and program Arduino. The classes are very interactive and exciting. Now I want to become a robotics engineer in the future!</p>
+              <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="quote">&ldquo;</div>
+              <img class="avatar" src="./images/student4.jpg" alt="Student" />
+              <h4>Student</h4>
+              <p class="role">EMBEDDED SYSTEMS</p>
+              <p class="text">Hiltek Centre for AI and Robotics Pvt. Ltd. provides industry-oriented training with real-time projects. I learned Arduino programming, sensor interfacing, and automation systems in a very simple and clear way.</p>
+              <div class="stars">★★★★☆</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== GALLERY ============== -->
+  <section id="gallery-section" class="section on-dark">
+    <div class="wrap" style="max-width: 980px;">
+      <div class="section-head center">
+        <span class="eyebrow on-dark">Gallery</span>
+        <h2>Our lab &amp; training moments</h2>
+        <p>Real hands-on moments from our internship programs.</p>
+      </div>
+
+      <div class="gallery-shell pcb-frame on-dark">
+        <div class="g-item active"><img src="./images/gallery1.jpeg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery2.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery3.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery4.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery5.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery6.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery7.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery8.jpeg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery9.jpg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery10.jpeg" alt="" /></div>
+        <div class="g-item"><img src="./images/gallery11.jpeg" alt="" /></div>
+
+        <div class="g-nav prev"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg></div>
+        <div class="g-nav next"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CTA BANNER ============== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-banner">
+        <h2>Ready to build something real?</h2>
+        <p>Applications for the next intake are open. Pick a track, fill the form, and get started.</p>
+        <a href="admission-form.html" class="btn-primary">Apply for Internship →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CONTACT ============== -->
+  <section id="contact" class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Contact Us</span>
+        <h2>Get in touch with Hiltek AI &amp; Robotics</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <div class="contact-card">
+            <div class="ic">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a.75.75 0 00.75-.75v-3.098a.75.75 0 00-.659-.743l-4.423-.632a.75.75 0 00-.69.369l-1.46 2.19a12.067 12.067 0 01-5.516-5.516l2.19-1.46a.75.75 0 00.369-.69l-.632-4.423A.75.75 0 008.348 3H5.25a.75.75 0 00-.75.75v3z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Contact</h4>
+              <p>94426 92814<br>hiltekaiandrobotics@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="ic">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.5"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Address</h4>
+              <p>St. Xavier's Campus, Chunkankadai,<br>Nagercoil, Tamil Nadu - 629003</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="ic">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2"/>
+                <circle cx="12" cy="12" r="9"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Schedule</h4>
+              <p>8 Hours / 6 Days Open<br>Office: 8:30 AM – 4:30 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-shell">
+          <div style="text-align:center; margin-bottom: 2rem;">
+            <span class="eyebrow">Get in Touch</span>
+            <h2 style="font-size: 1.7rem; margin: .6rem 0;">Ready to get started</h2>
+            <p style="color: var(--slate);">Contact us for AI, Robotics &amp; IoT solutions.</p>
+          </div>
+
+          <form action="mailto:hiltekaiandrobotics@gmail.com" method="post" enctype="text/plain" style="display:grid; grid-template-columns: 1fr; gap: 1.2rem;">
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1.2rem;">
+              <input type="text" name="Name" placeholder="Name" class="input-field" />
+              <input type="email" name="Email" placeholder="Email" class="input-field" />
+            </div>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1.2rem;">
+              <input type="text" name="Phone" placeholder="Phone" class="input-field" />
+              <input type="text" name="Subject" placeholder="Subject" class="input-field" />
+            </div>
+            <textarea rows="5" name="Message" placeholder="Type your message" class="input-field"></textarea>
+            <div style="text-align:center;">
+              <button type="submit" class="btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="site-footer">
+    <div class="top">
+      <div>
+        <h2 style="color:#fff; font-size:1.4rem; margin-bottom: 1rem;">Hiltek <span style="color:var(--cyan);">AI &amp; Robotics</span></h2>
+        <p style="font-size:.9rem; line-height:1.7; margin-bottom: 1.5rem; color:#8FA3BC;">
+          We train students in AI, Robotics and IoT through hands-on labs and real project work —
+          turning circuit diagrams into working prototypes.
+        </p>
+        <div style="display:flex; gap: .8rem;">
+          <a href="https://instagram.com/hiltek_ai_robotics" target="_blank" class="social-icon" aria-label="Instagram">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="https://facebook.com/HiltekAIandRobotics" target="_blank" class="social-icon" aria-label="Facebook">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2.3c0-2 1.2-3.2 3-3.2.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2V12h2.2l-.4 3h-1.8v7A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/hiltek-ai-and-robotics" target="_blank" class="social-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 23.5h4V7.98h-4V23.5zM8.5 7.98h3.8v2.1h.1c.5-1 1.9-2.1 4-2.1 4.3 0 5.1 2.8 5.1 6.4v9.1h-4v-8c0-1.9 0-4.3-2.6-4.3s-3 2-3 4.1v8.2h-4V7.98z"/></svg>
+          </a>
+          <a href="https://twitter.com/hiltek_airobotics" target="_blank" class="social-icon" aria-label="Twitter / X">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.1 1.5A4.5 4.5 0 0 0 12.1 9v1A10.6 10.6 0 0 1 3 4s-4 9 5 13a11.6 11.6 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.1-.8A7.7 7.7 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Special Activities</h4>
+        <ul class="footer-links">
+          <li><a href="admission-form.html?program=Summer%20Camp">Summer Camp</a></li>
+          <li><a href="admission-form.html?program=Workshops">Workshops</a></li>
+          <li><a href="admission-form.html?program=Seminars">Seminars</a></li>
+          <li><a href="admission-form.html?program=Internship%20Training">Internship Training</a></li>
+          <li><a href="admission-form.html?program=Hackathons">Hackathons</a></li>
+          <li><a href="admission-form.html?program=Guest%20Lecture">Guest Lecture</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Research Guidance</h4>
+        <ul class="footer-links">
+          <li><a href="admission-form.html?program=Machine%20Learning">Machine Learning</a></li>
+          <li><a href="admission-form.html?program=Artificial%20Intelligence">Artificial Intelligence</a></li>
+          <li><a href="admission-form.html?program=Mobile%20Robots">Mobile Robots</a></li>
+          <li><a href="admission-form.html?program=Assistive%20Devices">Assistive Devices</a></li>
+          <li><a href="admission-form.html?program=Smart%20Systems">Smart Systems</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Subscribe</h4>
+        <p style="font-size:.88rem; color:#8FA3BC; margin-bottom: 1.2rem;">Get updates on new intakes, workshops and expos.</p>
+        <form style="display:flex;">
+          <input type="email" placeholder="Email address" style="flex:1; padding: .8rem 1rem; border-radius: 6px 0 0 6px; background: var(--navy-2); border: 1px solid rgba(0,194,255,.25); color:#fff; font-size:.85rem;" />
+          <button type="submit" style="padding: 0 1.2rem; background: var(--copper); border:none; border-radius: 0 6px 6px 0; color:#fff; cursor:pointer;">➤</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div style="display:flex; gap: 1.5rem;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Legal Notice</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <p>© 2026 Hiltek Centre for AI &amp; Robotics. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
